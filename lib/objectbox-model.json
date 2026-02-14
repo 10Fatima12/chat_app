@@ -1,0 +1,130 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:2437318940568600839",
+      "lastPropertyId": "10:5344199588641540127",
+      "name": "MessageEntity",
+      "properties": [
+        {
+          "id": "1:6411265052415349098",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1822533945152769618",
+          "name": "messageId",
+          "indexId": "1:1115847655190622819",
+          "type": 9,
+          "flags": 2080
+        },
+        {
+          "id": "3:7103686177111769873",
+          "name": "senderId",
+          "type": 9
+        },
+        {
+          "id": "4:7243505330775996823",
+          "name": "receiverId",
+          "type": 9
+        },
+        {
+          "id": "5:6518989231449427555",
+          "name": "messageText",
+          "type": 9
+        },
+        {
+          "id": "6:8920992222603760456",
+          "name": "timestamp",
+          "type": 10
+        },
+        {
+          "id": "7:4058727026611829937",
+          "name": "isSent",
+          "type": 1
+        },
+        {
+          "id": "8:7001505270154810088",
+          "name": "isDelivered",
+          "type": 1
+        },
+        {
+          "id": "9:241550443731146842",
+          "name": "isRead",
+          "type": 1
+        },
+        {
+          "id": "10:5344199588641540127",
+          "name": "isSentByMe",
+          "type": 1
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:2722563796350458814",
+      "lastPropertyId": "8:7323354714451768366",
+      "name": "UserEntity",
+      "properties": [
+        {
+          "id": "1:6890057076502973945",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6895377395199739547",
+          "name": "uid",
+          "indexId": "2:5472239336489927268",
+          "type": 9,
+          "flags": 2080
+        },
+        {
+          "id": "3:5481585595269087311",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "4:2280660053265161600",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "5:6864771757823205554",
+          "name": "profileImagePath",
+          "type": 9
+        },
+        {
+          "id": "6:1099666269449399923",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "7:5584477599426493860",
+          "name": "isOnline",
+          "type": 1
+        },
+        {
+          "id": "8:7323354714451768366",
+          "name": "lastSeen",
+          "type": 10
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "2:2722563796350458814",
+  "lastIndexId": "2:5472239336489927268",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
